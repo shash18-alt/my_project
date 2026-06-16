@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-09%2021-00-02.png" added="2026-06-09T15:30:11.788180Z" modified="2026-06-16T09:21:24.518780Z" visited="2026-06-09T15:30:11.788185Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-06-09T15:30:11.788187Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:37.515553Z" count="5"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480610Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518779Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/cit/rtl/alu.v" added="2026-06-10T15:50:27.148124Z" modified="2026-06-15T15:27:45.244919Z" visited="2026-06-10T15:50:27.148125Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-verilog"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-06-15T15:27:45.244916Z" count="7"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-06-15T15:24:10.037140Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Downloads/CITProcessor_Chapter1.pdf" added="2026-06-15T09:04:56.747514Z" modified="2026-06-16T14:40:43.500939Z" visited="2026-06-15T09:04:56.747516Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/pdf"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;evince %U&apos;" modified="2026-06-16T14:40:42.636228Z" count="13"/>
+          <bookmark:application name="Document Viewer" exec="&apos;evince %u&apos;" modified="2026-06-16T14:40:43.500937Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-12%2014-14-08.png" added="2026-06-15T09:06:03.815750Z" modified="2026-06-16T09:21:24.518694Z" visited="2026-06-15T09:06:03.815751Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="LibreOffice 7.3" exec="&apos;soffice %u&apos;" modified="2026-06-15T09:06:03.815753Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:36.679949Z" count="3"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480535Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518693Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-12%2007-39-30.png" added="2026-06-15T10:11:21.469510Z" modified="2026-06-16T09:21:24.518800Z" visited="2026-06-15T10:11:21.469512Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-06-15T10:11:21.613811Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:37.340677Z" count="5"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480626Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518799Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-12%2007-48-00.png" added="2026-06-15T10:11:26.288347Z" modified="2026-06-16T09:21:24.518790Z" visited="2026-06-15T10:11:26.288349Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:37.036644Z" count="4"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480623Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518789Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-12%2007-51-57.png" added="2026-06-15T10:11:29.061856Z" modified="2026-06-16T09:21:24.518785Z" visited="2026-06-15T10:11:29.061857Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:36.887618Z" count="3"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480619Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518784Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-13%2009-20-50.png" added="2026-06-15T10:11:33.403136Z" modified="2026-06-16T09:21:24.518810Z" visited="2026-06-15T10:11:33.403137Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:36.504602Z" count="3"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480614Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518809Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/cit/docs/hello.txt" added="2026-06-15T10:15:33.241620Z" modified="2026-06-15T10:15:39.784105Z" visited="2026-06-15T10:15:33.241622Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gedit %U&apos;" modified="2026-06-15T10:15:33.241625Z" count="1"/>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-06-15T10:15:39.784101Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2011-25-17.png" added="2026-06-16T07:01:28.748073Z" modified="2026-06-16T09:21:24.518775Z" visited="2026-06-16T07:01:28.748078Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-06-16T07:01:28.913826Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:37.712021Z" count="3"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480606Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518773Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2011-19-12.png" added="2026-06-16T07:01:30.995711Z" modified="2026-06-16T09:21:24.518764Z" visited="2026-06-16T07:01:30.995712Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:37.881719Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480601Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518763Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2011-06-36.png" added="2026-06-16T07:01:32.287876Z" modified="2026-06-16T09:21:24.518754Z" visited="2026-06-16T07:01:32.287878Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:38.143561Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480592Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518753Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2011-00-25.png" added="2026-06-16T07:01:32.871562Z" modified="2026-06-16T09:21:24.518759Z" visited="2026-06-16T07:01:32.871564Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:38.445930Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480597Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518758Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2022-02-55.png" added="2026-06-16T07:01:33.307477Z" modified="2026-06-16T09:21:24.518745Z" visited="2026-06-16T07:01:33.307478Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:38.533610Z" count="2"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480583Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518743Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2021-57-21.png" added="2026-06-16T07:01:33.840817Z" modified="2026-06-16T09:21:24.518749Z" visited="2026-06-16T07:01:33.840818Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:33.840823Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480588Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518748Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2021-49-20.png" added="2026-06-16T07:01:34.248499Z" modified="2026-06-16T09:21:24.518728Z" visited="2026-06-16T07:01:34.248500Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:34.248503Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480564Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518726Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2021-26-13.png" added="2026-06-16T07:01:34.656898Z" modified="2026-06-16T09:21:24.518739Z" visited="2026-06-16T07:01:34.656899Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:34.656904Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480569Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518738Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2021-08-43.png" added="2026-06-16T07:01:34.793734Z" modified="2026-06-16T09:21:24.518851Z" visited="2026-06-16T07:01:34.793737Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:34.793742Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480573Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518850Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2020-59-01.png" added="2026-06-16T07:01:35.014714Z" modified="2026-06-16T09:21:24.518845Z" visited="2026-06-16T07:01:35.014716Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:35.014719Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480579Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518844Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2020-55-48.png" added="2026-06-16T07:01:35.237432Z" modified="2026-06-16T09:21:24.518713Z" visited="2026-06-16T07:01:35.237433Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:35.237436Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480548Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518712Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2020-53-29.png" added="2026-06-16T07:01:35.397599Z" modified="2026-06-16T09:21:24.518734Z" visited="2026-06-16T07:01:35.397600Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:35.397604Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480552Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518733Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2016-03-26.png" added="2026-06-16T07:01:35.678536Z" modified="2026-06-16T09:21:24.518718Z" visited="2026-06-16T07:01:35.678537Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:35.678540Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480556Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518717Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2015-47-47.png" added="2026-06-16T07:01:35.872561Z" modified="2026-06-16T09:21:24.518722Z" visited="2026-06-16T07:01:35.872563Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:35.872568Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480559Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518721Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2015-46-53.png" added="2026-06-16T07:01:36.026826Z" modified="2026-06-16T09:21:24.518701Z" visited="2026-06-16T07:01:36.026829Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:36.026831Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480539Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518699Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-15%2015-44-30.png" added="2026-06-16T07:01:36.307462Z" modified="2026-06-16T09:21:24.518708Z" visited="2026-06-16T07:01:36.307463Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-06-16T07:01:36.307469Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480544Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518707Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2012-41-22.png" added="2026-06-16T09:20:54.843211Z" modified="2026-06-16T09:21:24.518840Z" visited="2026-06-16T09:20:54.843212Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480531Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518839Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2012-45-55.png" added="2026-06-16T09:20:54.843216Z" modified="2026-06-16T09:21:24.518805Z" visited="2026-06-16T09:20:54.843217Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480526Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518804Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2014-00-13.png" added="2026-06-16T09:20:54.843221Z" modified="2026-06-16T09:21:24.518795Z" visited="2026-06-16T09:20:54.843222Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480522Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518794Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2014-20-40.png" added="2026-06-16T09:20:54.843226Z" modified="2026-06-16T09:21:24.518835Z" visited="2026-06-16T09:20:54.843226Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480518Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518834Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2014-21-36.png" added="2026-06-16T09:20:54.843230Z" modified="2026-06-16T09:21:24.518770Z" visited="2026-06-16T09:20:54.843231Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480512Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518768Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2014-29-51.png" added="2026-06-16T09:20:54.843238Z" modified="2026-06-16T09:21:24.518829Z" visited="2026-06-16T09:20:54.843238Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480505Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518814Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/shaashvat/Pictures/Screenshots/Screenshot%20from%202026-06-16%2014-36-28.png" added="2026-06-16T09:20:54.843242Z" modified="2026-06-16T09:21:24.518682Z" visited="2026-06-16T09:20:54.843242Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-06-16T09:21:24.480484Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-06-16T09:21:24.518679Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

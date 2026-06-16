@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Evince.desktop" score="897" last-seen="1781622168"/>
+    <application id="org.gnome.eog.desktop" score="8" last-seen="1781593314"/>
+    <application id="org.gnome.Nautilus.desktop" score="119" last-seen="1781622125"/>
+    <application id="firefox_firefox.desktop" score="1110" last-seen="1781622323"/>
+    <application id="org.gnome.Terminal.desktop" score="1851" last-seen="1781622323"/>
+    <application id="org.gnome.gedit.desktop" score="18" last-seen="1781537268"/>
+    <application id="org.gnome.Cheese.desktop" score="0" last-seen="1781106512"/>
+    <application id="libreoffice-writer.desktop" score="12" last-seen="1781514419"/>
+    <application id="gnome-control-center.desktop" score="4" last-seen="1781106553"/>
+    <application id="update-manager.desktop" score="0" last-seen="1781586777"/>
+  </context>
+</application-state>
