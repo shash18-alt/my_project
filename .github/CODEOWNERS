@@ -1,0 +1,5 @@
+# SystemVerilog files owned by you
+*.sv @shash18-alt
+
+# GitHub Actions workflows owned by your friend
+.github/workflows/* @Goku-2307

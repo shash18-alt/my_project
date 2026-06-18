@@ -30,13 +30,13 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="file:///home/shaashvat/Downloads/CITProcessor_Chapter1.pdf" added="2026-06-15T09:04:56.747514Z" modified="2026-06-16T14:40:43.500939Z" visited="2026-06-15T09:04:56.747516Z">
+  <bookmark href="file:///home/shaashvat/Downloads/CITProcessor_Chapter1.pdf" added="2026-06-15T09:04:56.747514Z" modified="2026-06-16T16:48:14.853700Z" visited="2026-06-15T09:04:56.747516Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/pdf"/>
         <bookmark:applications>
-          <bookmark:application name="org.gnome.Nautilus" exec="&apos;evince %U&apos;" modified="2026-06-16T14:40:42.636228Z" count="13"/>
-          <bookmark:application name="Document Viewer" exec="&apos;evince %u&apos;" modified="2026-06-16T14:40:43.500937Z" count="7"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;evince %U&apos;" modified="2026-06-16T15:57:28.124683Z" count="15"/>
+          <bookmark:application name="Document Viewer" exec="&apos;evince %u&apos;" modified="2026-06-16T16:48:14.853698Z" count="8"/>
         </bookmark:applications>
       </metadata>
     </info>

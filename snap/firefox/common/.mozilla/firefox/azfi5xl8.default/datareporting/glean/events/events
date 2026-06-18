@@ -1,17 +1,17 @@
-{"timestamp":1577307,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781622192944","path_key":"clean","loadfail_reason":"File doesn't exist.","can_load":"false"}}
-{"timestamp":1577373,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781622192999","path_key":"recovery","can_load":"true","loadfail_reason":"N/A"}}
-{"timestamp":1577373,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"loadfail_reason":"N/A","path_key":"recovery","can_load":"true","glean_timestamp":"1781622192999"}}
-{"timestamp":1577393,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_ok":"true","shutdown_reason":"final-state-write-incomplete","glean_timestamp":"1781622193019"}}
-{"timestamp":1580196,"category":"webcompatreporting","name":"reason_dropdown","extra":{"glean_timestamp":"1781622195822","setting":"required"}}
-{"timestamp":1585327,"category":"nimbus_events","name":"startup_database_consistency","extra":{"db_active_count":"32","total_store_count":"36","primary":"database","total_db_count":"36","store_active_count":"32","glean_timestamp":"1781622200956","trigger":"startup"}}
-{"timestamp":1586756,"category":"jsonfile","name":"load_autofillprofiles","extra":{"value":"error_notfounderror","glean_timestamp":"1781622202382"}}
-{"timestamp":1587172,"category":"doh","name":"state_rollback","extra":{"value":"null","glean_timestamp":"1781622202804"}}
-{"timestamp":1587192,"category":"jsonfile","name":"load_logins","extra":{"value":"error_notfounderror","glean_timestamp":"1781622202823"}}
-{"timestamp":1588551,"category":"containers","name":"container_profile_loaded","extra":{"containers":"4","glean_timestamp":"1781622204177"}}
-{"timestamp":1589266,"category":"upgrade_dialog","name":"trigger_reason","extra":{"glean_timestamp":"1781622204892","value":"not-major"}}
-{"timestamp":1594909,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1781622210535"}}
-{"timestamp":1595568,"category":"normandy","name":"expose_nimbus_experiment","extra":{"featureId":"spotlight","glean_timestamp":"1781622211194","value":"fox-doodle-multi-action-cta-2025-dummy-rollout-v2","branchSlug":"treatment-a"}}
-{"timestamp":1595568,"category":"nimbus_events","name":"exposure","extra":{"branch":"treatment-a","glean_timestamp":"1781622211194","experiment":"fox-doodle-multi-action-cta-2025-dummy-rollout-v2","feature_id":"spotlight"}}
-{"timestamp":1596366,"category":"normandy","name":"expose_nimbus_experiment","extra":{"branchSlug":"rollout","featureId":"newtabTrainhopAddon","glean_timestamp":"1781622211993","value":"new-tab-15342026061040323-to-release-151-wcw-v3"}}
-{"timestamp":1596366,"category":"nimbus_events","name":"exposure","extra":{"branch":"rollout","feature_id":"newtabTrainhopAddon","glean_timestamp":"1781622211993","experiment":"new-tab-15342026061040323-to-release-151-wcw-v3"}}
-{"timestamp":1596697,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1781622212323"}}
+{"timestamp":312080,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781628553893","loadfail_reason":"File doesn't exist.","can_load":"false","path_key":"clean"}}
+{"timestamp":312129,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"loadfail_reason":"N/A","glean_timestamp":"1781628553938","path_key":"recovery","can_load":"true"}}
+{"timestamp":312129,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"glean_timestamp":"1781628553938","loadfail_reason":"N/A","path_key":"recovery","can_load":"true"}}
+{"timestamp":312141,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_reason":"final-state-write-incomplete","shutdown_ok":"true","glean_timestamp":"1781628553950"}}
+{"timestamp":314724,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1781628556533"}}
+{"timestamp":317407,"category":"nimbus_events","name":"startup_database_consistency","extra":{"trigger":"startup","db_active_count":"32","glean_timestamp":"1781628559222","store_active_count":"32","primary":"database","total_store_count":"36","total_db_count":"36"}}
+{"timestamp":318332,"category":"jsonfile","name":"load_autofillprofiles","extra":{"glean_timestamp":"1781628560141","value":"error_notfounderror"}}
+{"timestamp":318935,"category":"doh","name":"state_rollback","extra":{"glean_timestamp":"1781628560749","value":"null"}}
+{"timestamp":319307,"category":"jsonfile","name":"load_logins","extra":{"value":"error_notfounderror","glean_timestamp":"1781628561116"}}
+{"timestamp":320621,"category":"containers","name":"container_profile_loaded","extra":{"glean_timestamp":"1781628562429","containers":"4"}}
+{"timestamp":321219,"category":"upgrade_dialog","name":"trigger_reason","extra":{"value":"not-major","glean_timestamp":"1781628563027"}}
+{"timestamp":323222,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1781628565031"}}
+{"timestamp":323776,"category":"normandy","name":"expose_nimbus_experiment","extra":{"value":"fox-doodle-multi-action-cta-2025-dummy-rollout-v2","branchSlug":"treatment-a","glean_timestamp":"1781628565584","featureId":"spotlight"}}
+{"timestamp":323776,"category":"nimbus_events","name":"exposure","extra":{"glean_timestamp":"1781628565584","feature_id":"spotlight","branch":"treatment-a","experiment":"fox-doodle-multi-action-cta-2025-dummy-rollout-v2"}}
+{"timestamp":323855,"category":"normandy","name":"expose_nimbus_experiment","extra":{"branchSlug":"rollout","glean_timestamp":"1781628565664","featureId":"newtabTrainhopAddon","value":"new-tab-15342026061040323-to-release-151-wcw-v3"}}
+{"timestamp":323855,"category":"nimbus_events","name":"exposure","extra":{"experiment":"new-tab-15342026061040323-to-release-151-wcw-v3","glean_timestamp":"1781628565664","feature_id":"newtabTrainhopAddon","branch":"rollout"}}
+{"timestamp":323900,"category":"nimbus_events","name":"database_write","extra":{"success":"true","glean_timestamp":"1781628565708"}}
